@@ -285,20 +285,6 @@ Real screenshots captured from the live running InternTrack application connecte
 
 ---
 
-## Documented CodeZero Development Activities
-
-> Replace each placeholder below with **actual** CodeZero sessions you run and verify, along with screenshots as evidence.
-
-| # | Activity | Task | AI Assistance | Independent Verification | Outcome |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Architecture | *Add task performed* | *Describe CodeZero output* | *Describe how you verified it* | *Record actual result* |
-| 2 | Backend API | *Add task performed* | *Describe CodeZero output* | *Describe how you verified it* | *Record actual result* |
-| 3 | Frontend UI | *Add task performed* | *Describe CodeZero output* | *Describe how you verified it* | *Record actual result* |
-| 4 | Integration | *Add task performed* | *Describe CodeZero output* | *Describe how you verified it* | *Record actual result* |
-| 5 | Testing & QA | *Add task performed* | *Describe CodeZero output* | *Describe how you verified it* | *Record actual result* |
-
----
-
 ## Known Limitations
 
 - **Token Storage:** JWT is stored in `localStorage` for simplicity in SPA development; switching to `HttpOnly; Secure; SameSite` cookies is recommended for hardened production deployments.

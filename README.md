@@ -261,13 +261,27 @@ npm run build
 
 ## Screenshots
 
-> Add real screenshots after running the app with your MongoDB database connected.
+Real screenshots captured from the live running InternTrack application connected to MongoDB Atlas (temporary audit account data was deleted afterward):
 
-- `[ ]` Login / Register page
-- `[ ]` Dashboard with live analytics charts
-- `[ ]` Applications table with search & filters
-- `[ ]` Application details & status history timeline
-- `[ ]` Profile settings page
+### Login (Glassmorphism Auth & Custom Hero Artwork)
+![InternTrack Login Page](docs/screenshots/login.png)
+
+### Dashboard Analytics (Live KPIs, Charts & Upcoming Reminders)
+![InternTrack Dashboard Page](docs/screenshots/dashboard.png)
+
+### Applications Table (Search, Filters, Priority & Pagination)
+![InternTrack Applications Page](docs/screenshots/applications.png)
+
+### Application Details & Status Timeline
+![InternTrack Application Details Page](docs/screenshots/details.png)
+
+### Profile Settings
+![InternTrack Profile Page](docs/screenshots/profile.png)
+
+### Mobile Responsive View (`390×844`)
+![InternTrack Mobile Applications View](docs/screenshots/mobile-applications.png)
+
+*(Note: `details.png` was captured prior to moving toast notifications from top-right to bottom-right.)*
 
 ---
 
